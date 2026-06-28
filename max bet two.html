@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center;">
+        <h1>Maximum Between Two Numbers</h1>
+    
+
+    <label>Enter First Number:</label>
+    <input type="number" id="num1">
+
+    <br><br>
+
+    <label>Enter Second Number:</label>
+    <input type="number" id="num2">
+    
+    <br><br>
+
+    <button onclick="findMax()">Find Maximum</button>
+
+    <p id="result"></p>
+    <div/>
+
+    <script>
+        function findMax() {
+            let num1 = parseInt(document.getElementById("num1").value);
+            let num2 = parseInt(document.getElementById("num2").value);
+
+            if (num1 > num2) {
+                document.getElementById("result").innerHTML = num1 + " is the Maximum Number.";
+            } else if (num2 > num1) {
+                document.getElementById("result").innerHTML = num2 + " is the Maximum Number.";
+            } else {
+                document.getElementById("result").innerHTML = "Both numbers are equal.";
+            }
+        }
+    </script>
+</body>
+</html>
